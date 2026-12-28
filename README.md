@@ -17,7 +17,7 @@ This repository is the OpenKH Mod Manager port of the Nexus Mods release **1.2.1
 1. Open `OpenKh.Tools.ModsManager.exe` and configure it for your PC game installation.
 2. Select **Kingdom Hearts 1** in the game selector.
 3. Choose **Mods → Install a new mod** and enter `DaniKH1/KH1-Vanilla-Heartless`.
-4. Enable **Vanilla Heartless** in the mod list.
+4. Enable **KH1 Vanilla Heartless** in the mod list.
 5. In **Mod Loader**, select **Build and Run**, or choose **Build Only** and launch the game normally.
 
 ## Credits
