@@ -1,7 +1,7 @@
 <img width="1005" height="635" alt="image" src="https://github.com/user-attachments/assets/7c0ee371-3a3e-4a2a-9308-d2a2b4531cd0" />
 
 
-# Vanilla Heartless
+# KH1 Vanilla Heartless
 
 An unofficial texture mod for **Kingdom Hearts Final Mix** that replaces the Final Mix Heartless recolors with their vanilla appearance from **Kingdom Hearts Re:Chain of Memories HD**.
 
