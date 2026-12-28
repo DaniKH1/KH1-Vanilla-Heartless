@@ -1,8 +1,8 @@
 # Vanilla Heartless
 
-OpenKH Mod Manager package for **Kingdom Hearts Final Mix on PC**. This prepares the Vanilla Heartless mod for OpenKH using the assets from the existing KHPCPatchManager package.
+Replaces Final Mix recolors with the Vanilla version from Re Chain of Memories HD. This is the OpenKH Mod Manager package for **Kingdom Hearts Final Mix on PC**, prepared from the Nexus Mods release (version 1.2.1) using the existing KHPCPatchManager assets.
 
-Original Nexus Mods release: https://www.nexusmods.com/kingdomheartsfinalmix/mods/8
+Nexus Mods release (version 1.2.1): https://www.nexusmods.com/kingdomheartsfinalmix/mods/8
 
 ## Install
 
