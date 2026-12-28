@@ -1,0 +1,2645 @@
+title: Vanilla Heartless
+originalAuthor: DaniKH1
+description: Restores the vanilla Heartless appearance in Kingdom Hearts Final Mix for PC.
+game: kh1
+assets:
+- name: 'remastered/xa_di_3001.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c0.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c1.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c2.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c3.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c4.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c5.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c6.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c7.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c8.dds'
+- name: 'remastered/xa_di_3001.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3001.mdls/-1c9.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c0.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c1.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c2.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c3.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c4.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c5.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c6.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c7.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c8.dds'
+- name: 'remastered/xa_di_3009.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_di_3009.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2160.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2160.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2160.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2160.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2160.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2160.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2160.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2160.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2160.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2160.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2160.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2160.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2169.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2169.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2169.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2169.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2169.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2169.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2169.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2169.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2169.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2169.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2169.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2169.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2200.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2200.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2200.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2200.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2200.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2200.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2200.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2200.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2200.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2200.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2200.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2200.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2201.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2201.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2201.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2201.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2201.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2201.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2201.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2201.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2201.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2201.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2201.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2201.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2209.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2209.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2209.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2209.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2209.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2209.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2209.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2209.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2209.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2209.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2209.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2209.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2210.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2210.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2210.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2210.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2210.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2210.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2210.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2210.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2210.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2210.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2210.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2210.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2219.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2219.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2219.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2219.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2219.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2219.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2219.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2219.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2219.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2219.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2219.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2219.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2220.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2220.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2220.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2220.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2220.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2220.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2220.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2220.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2220.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2220.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2220.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2220.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2221.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2221.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2221.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2221.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2221.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2221.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2221.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2221.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2221.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2221.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2221.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2221.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2229.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2229.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2229.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2229.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2229.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2229.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2229.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2229.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2229.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2229.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2229.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2229.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2230.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2230.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2230.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2230.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2230.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2230.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2230.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2230.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2230.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2230.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2230.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2230.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2230.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2230.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2231.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2231.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2231.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2231.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2231.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2231.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2231.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2231.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2231.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2231.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2231.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2231.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2231.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2231.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2238.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2238.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2238.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2238.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2238.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2238.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2238.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2238.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2238.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2238.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2238.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2238.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2238.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2238.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2239.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2239.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2239.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2239.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2239.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2239.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2239.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2239.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2239.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2239.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2239.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2239.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2239.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2239.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c8.dds'
+- name: 'remastered/xa_ex_2240.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2240.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c8.dds'
+- name: 'remastered/xa_ex_2249.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2249.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c8.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1ca.dds'
+- name: 'remastered/xa_ex_2270.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2270.mdls/-1cb.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c8.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1ca.dds'
+- name: 'remastered/xa_ex_2279.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2279.mdls/-1cb.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c8.dds'
+- name: 'remastered/xa_ex_2310.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2310.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c8.dds'
+- name: 'remastered/xa_ex_2319.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2319.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2320.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2320.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2320.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2320.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2320.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2320.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2320.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2320.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2320.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2320.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2320.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2320.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2329.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2329.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2329.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2329.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2329.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2329.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2329.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2329.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2329.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2329.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2329.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2329.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2330.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2330.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2330.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2330.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2330.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2330.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2330.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2330.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2330.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2330.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2330.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2330.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2339.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2339.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2339.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2339.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2339.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2339.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2339.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2339.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2339.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2339.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2339.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_ex_2339.mdls/-1c5.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c0.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c1.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c2.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c3.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c4.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c5.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c6.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c7.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c8.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1c9.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1ca.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1cb.dds'
+- name: 'remastered/xa_pi_3000.mdls/-1cc.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3000.mdls/-1cc.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c0.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c1.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c2.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c3.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c4.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c5.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c6.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c7.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c8.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1c9.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1ca.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1cb.dds'
+- name: 'remastered/xa_pi_3009.mdls/-1cc.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pi_3009.mdls/-1cc.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c0.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c1.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c2.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c3.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c4.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c5.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c6.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c7.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c8.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1c9.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1ca.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1cb.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1cc.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1cc.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1cd.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1cd.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1ce.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1ce.dds'
+- name: 'remastered/xa_pp_3010.mdls/-1cf.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-1cf.dds'
+- name: 'remastered/xa_pp_3010.mdls/-c0.cvbl'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3010.mdls/-c0.cvbl'
+- name: 'remastered/xa_pp_3019.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c0.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c1.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c2.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c3.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c4.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c5.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c6.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c7.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c8.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1c9.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1ca.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1cb.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1cc.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1cc.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1cd.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1cd.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1ce.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1ce.dds'
+- name: 'remastered/xa_pp_3019.mdls/-1cf.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-1cf.dds'
+- name: 'remastered/xa_pp_3019.mdls/-c0.cvbl'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_pp_3019.mdls/-c0.cvbl'
+- name: 'remastered/xa_tw_3000.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3000.mdls/-1c0.dds'
+- name: 'remastered/xa_tw_3000.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3000.mdls/-1c1.dds'
+- name: 'remastered/xa_tw_3009.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3009.mdls/-1c0.dds'
+- name: 'remastered/xa_tw_3009.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3009.mdls/-1c1.dds'
+- name: 'remastered/xa_tw_3010.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3010.mdls/-1c0.dds'
+- name: 'remastered/xa_tw_3010.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3010.mdls/-1c1.dds'
+- name: 'remastered/xa_tw_3019.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3019.mdls/-1c0.dds'
+- name: 'remastered/xa_tw_3019.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tw_3019.mdls/-1c1.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1c4.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1c5.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1c6.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1ca.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1cb.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1cc.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1cc.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1cd.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1cd.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1ce.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1ce.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1cf.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1cf.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1d0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1d0.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1d1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1d1.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1d2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1d2.dds'
+- name: 'remastered/xa_tz_3020.mdls/-1d3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3020.mdls/-1d3.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1c4.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1c5.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1c6.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1ca.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1ca.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1cb.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1cb.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1cc.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1cc.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1cd.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1cd.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1ce.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1ce.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1cf.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1cf.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1d0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1d0.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1d1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1d1.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1d2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1d2.dds'
+- name: 'remastered/xa_tz_3029.mdls/-1d3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fifth
+  source:
+  - name: 'kh1_fifth/remastered/xa_tz_3029.mdls/-1d3.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c0.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c1.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c2.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c3.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c4.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c5.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c6.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c7.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c8.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c8.dds'
+- name: 'remastered/xa_di_3000.mdls/-1c9.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_di_3000.mdls/-1c9.dds'
+- name: 'remastered/xa_ex_2020.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_ex_2020.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2020.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_ex_2020.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2020.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_first
+  source:
+  - name: 'kh1_first/remastered/xa_ex_2020.mdls/-1c2.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c0.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c1.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c2.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c3.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c4.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c5.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c6.dds'
+- name: 'remastered/xa_aw_3000.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3000.mdls/-1c7.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c0.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c1.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c2.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c3.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c4.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c5.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c6.dds'
+- name: 'remastered/xa_aw_3009.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_aw_3009.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2010.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2010.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2010.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2010.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2010.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2010.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2010.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2010.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2010.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2010.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2019.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2019.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2019.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2019.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2019.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2019.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2019.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2019.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2019.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2019.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2030.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2030.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2030.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2030.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2030.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2030.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2030.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2030.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2030.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2030.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2039.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2039.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2039.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2039.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2039.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2039.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2039.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2039.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2039.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2039.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2040.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2040.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2040.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2040.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2040.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2040.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2040.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2040.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2040.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2040.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2049.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2049.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2049.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2049.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2049.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2049.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2049.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2049.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2049.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2049.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2050.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2050.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2050.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2050.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2050.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2050.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2050.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2050.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2050.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2050.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2050.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2050.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2050.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2050.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2059.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2059.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2059.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2059.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2059.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2059.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2059.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2059.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2059.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2059.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2059.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2059.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2059.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2059.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2060.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2060.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2060.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2060.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2060.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2060.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2060.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2060.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2060.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2060.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2060.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2060.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2069.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2069.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2069.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2069.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2069.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2069.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2069.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2069.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2069.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2069.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2069.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2069.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2070.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2070.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2070.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2070.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2070.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2070.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2070.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2070.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2070.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2070.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2070.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2070.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2079.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2079.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2079.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2079.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2079.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2079.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2079.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2079.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2079.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2079.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2079.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2079.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2080.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2080.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c6.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c6.dds'
+- name: 'remastered/xa_ex_2089.mdls/-1c7.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2089.mdls/-1c7.dds'
+- name: 'remastered/xa_ex_2090.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2090.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2090.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2090.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2090.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2090.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2090.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2090.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2090.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2090.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2090.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2090.mdls/-1c5.dds'
+- name: 'remastered/xa_ex_2099.mdls/-1c0.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2099.mdls/-1c0.dds'
+- name: 'remastered/xa_ex_2099.mdls/-1c1.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2099.mdls/-1c1.dds'
+- name: 'remastered/xa_ex_2099.mdls/-1c2.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2099.mdls/-1c2.dds'
+- name: 'remastered/xa_ex_2099.mdls/-1c3.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2099.mdls/-1c3.dds'
+- name: 'remastered/xa_ex_2099.mdls/-1c4.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2099.mdls/-1c4.dds'
+- name: 'remastered/xa_ex_2099.mdls/-1c5.dds'
+  method: copy
+  platform: pc
+  package: kh1_fourth
+  source:
+  - name: 'kh1_fourth/remastered/xa_ex_2099.mdls/-1c5.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-1400.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-1400.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-16800.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-16800.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-1a400.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-1a400.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-1b800.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-1b800.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-1cc00.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-1cc00.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-1e000.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-1e000.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-1f400.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-1f400.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-21c00.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-21c00.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-25800.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-25800.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-26c00.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-26c00.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-28000.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-28000.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-2e400.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-2e400.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-2f800.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-2f800.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-30c00.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-30c00.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-32000.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-32000.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-33400.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-33400.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-3c00.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-3c00.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-6400.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-6400.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-7800.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-7800.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-8c00.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-8c00.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-a000.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-a000.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-b400.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-b400.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-c800.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-c800.dds'
+- name: 'remastered/menu/md_dic_heart.bin/-dc00.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_dic_heart.bin/-dc00.dds'
+- name: 'remastered/menu/md_memo.bin/-0.dds'
+  method: copy
+  platform: pc
+  package: kh1_third
+  source:
+  - name: 'kh1_third/remastered/menu/md_memo.bin/-0.dds'
