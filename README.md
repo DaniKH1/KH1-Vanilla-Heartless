@@ -23,8 +23,3 @@ The credited contributors' assets are included in this repository with permissio
 ## Source release
 
 [Vanilla Heartless on Nexus Mods](https://www.nexusmods.com/kingdomheartsfinalmix/mods/8) — version 1.2.1.
-
-## OpenKH topics
-
-- `openkh-mods`
-- `kh1`
